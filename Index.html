@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coundown & Quotes</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- GSAP Library -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+</head>
+<body>
+    <!-- Background elements -->
+    <div class="bg-circle circle-1"></div>
+    <div class="bg-circle circle-2"></div>
+
+    <!-- Toggle Button -->
+    <button class="toggle-btn" id="toggleBtn">Show Timer</button>
+
+    <!-- Beautiful Analog Clock -->
+    <div class="analog-clock hidden" id="analogClock">
+        <div class="clock-face">
+            <div class="clock-marks" id="clockMarks"></div>
+            <div class="hand hour-hand" id="hourHand"></div>
+            <div class="hand minute-hand" id="minuteHand"></div>
+            <div class="hand second-hand" id="secondHand"></div>
+            <div class="center-dot"></div>
+        </div>
+        <div class="digital-time" id="digitalTime">--:-- --</div>
+    </div>
+
+    <!-- Main Container -->
+    <div class="container">
+        <!-- Timer Section -->
+        <div class="timer-section" id="timerSection">
+            <h1>Countdown Timer</h1>
+            <p class="subtitle">Set your timer and focus</p>
+            
+            <div class="input-group">
+                <input type="number" id="secondsInput" placeholder="Enter seconds (e.g., 60)">
+                <button class="btn-start" id="startBtn">Start</button>
+            </div>
+            
+            <div class="timer gradient-text" id="timer">00:00</div>
+            
+            <div class="controls">
+                <button class="btn-control" id="pauseBtn" disabled>Pause</button>
+                <button class="btn-control" id="resumeBtn" disabled>Resume</button>
+                <button class="btn-control" id="resetBtn" disabled>Reset</button>
+            </div>
+            
+            <div class="message" id="message"></div>
+        </div>
+
+        <!-- Quote Section -->
+        <div class="quote-container active" id="quoteSection">
+            <div class="quote-text" id="quoteText">Click the button to get an inspirational quote</div>
+            <div class="quote-author" id="quoteAuthor"></div>
+            <button class="new-quote-btn" id="newQuoteBtn">New Quote</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
